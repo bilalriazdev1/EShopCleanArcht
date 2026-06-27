@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EShop.Application/EShop.Application.csproj" />
+  <Project Path="EShop.Domain/EShop.Domain.csproj" />
+  <Project Path="EShop.Infrastructure/EShop.Infrastructure.csproj" />
+  <Project Path="EShopCleanArcht/EShop.WebApi.csproj" />
+  <Project Path="Shared_Config/Shared_Config.csproj" />
+</Solution>
